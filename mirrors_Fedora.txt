@@ -1,0 +1,3 @@
+https://repo.iut.ac.ir/repo/fedora
+https://mirror.kernel.ir/fedora
+https://mirror.mobinhost.com/fedora

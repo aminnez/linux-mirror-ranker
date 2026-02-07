@@ -1,0 +1,15 @@
+https://ir.debian.sindad.cloud/debian
+http://repo.iut.ac.ir/repo/debian
+https://mirror.iranserver.com/debian
+https://mirror.arvancloud.ir/debian
+https://mirror.0-1.cloud/debian
+https://mirrors.pardisco.co/debian
+https://archive.ubuntu.petiak.ir/debian
+https://mirror.faraso.org/debian
+http://mirror.aminidc.com/debian
+https://repo.abrha.net/debian
+https://mirror.manageit.ir/debian
+https://mirror.digitalvps.ir/debian
+http://mirror-linux.runflare.com/debian
+https://debian.jamko.ir
+https://debian.mobinhost.com/debian

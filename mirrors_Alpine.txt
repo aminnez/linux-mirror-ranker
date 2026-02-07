@@ -1,0 +1,2 @@
+https://mirrors.pardisco.co/alpine
+https://mirrors.kubarcloud.com/alpine

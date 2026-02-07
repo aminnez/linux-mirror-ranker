@@ -1,0 +1,3 @@
+https://mirror.iranserver.com/centos
+https://mirrors.pardisco.co/centos
+https://mirror.faraso.org/centos
